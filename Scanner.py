@@ -246,7 +246,7 @@ def test_agent_id_handling():
     
     return result.stdout.strip() == agent_id
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     # Check if running as root
     if os.geteuid() != 0:
         print("âš ï¸ This scanner requires root/sudo privileges.")
